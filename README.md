@@ -11,7 +11,7 @@ pi coding-agent의 `/commit` 확장입니다. **변경 분석 → 단일/분할 
 
 ## 실행 / 로컬 설치
 
-확인한 환경: **pi-coding-agent 1.0.0, pi-ai 1.0.0**, Node ≥22.19, Git, Bun 1.4.2.
+확인한 환경: **pi-coding-agent 1.12.0, pi-ai 1.12.0**, Node ≥22.19, Git, Bun 1.4.2.
 런타임 TS는 pi가 로드하므로 빌드가 필요 없습니다. Bun은 개발/테스트용입니다.
 
 먼저 원하는 Git 프로젝트 디렉터리에서 일회성으로 사용하세요:
